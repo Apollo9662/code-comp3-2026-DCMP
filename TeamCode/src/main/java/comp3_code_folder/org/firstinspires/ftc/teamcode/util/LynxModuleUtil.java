@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.util;
+package comp3_code_folder.org.firstinspires.ftc.teamcode.util;
 
 import com.qualcomm.hardware.lynx.LynxModule;
 import com.qualcomm.robotcore.hardware.HardwareMap;
@@ -122,3 +122,4 @@ public class LynxModuleUtil {
         }
     }
 }
+

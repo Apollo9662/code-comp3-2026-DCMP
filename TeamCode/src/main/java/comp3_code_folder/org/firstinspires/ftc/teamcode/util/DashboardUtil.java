@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.util;
+package comp3_code_folder.org.firstinspires.ftc.teamcode.util;
 
 import com.acmerobotics.dashboard.canvas.Canvas;
 import com.acmerobotics.roadrunner.geometry.Pose2d;
@@ -52,3 +52,4 @@ public class DashboardUtil {
         canvas.strokeLine(x1, y1, x2, y2);
     }
 }
+

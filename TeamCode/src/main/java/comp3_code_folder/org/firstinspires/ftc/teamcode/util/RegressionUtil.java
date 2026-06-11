@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.util;
+package comp3_code_folder.org.firstinspires.ftc.teamcode.util;
 
 import androidx.annotation.Nullable;
 
@@ -154,3 +154,4 @@ public class RegressionUtil {
         return new AccelResult(Math.abs(accelReg.getSlope()), accelReg.getRSquare());
     }
 }
+
