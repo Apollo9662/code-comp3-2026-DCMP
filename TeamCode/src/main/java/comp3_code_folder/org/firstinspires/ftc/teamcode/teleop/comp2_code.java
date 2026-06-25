@@ -6,6 +6,7 @@ import com.acmerobotics.roadrunner.geometry.Pose2d;
 import com.acmerobotics.roadrunner.util.Angle;
 import com.qualcomm.hardware.rev.RevHubOrientationOnRobot;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
+import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorEx;
 import com.qualcomm.robotcore.hardware.DcMotorSimple;
@@ -19,7 +20,7 @@ import comp3_code_folder.org.firstinspires.ftc.teamcode.drive.SampleMecanumDrive
 
 
 @Config
-//@TeleOp(name = "COMP2_DO_NOT_TOUCH!", group = "drive")
+@TeleOp(name = "COMP2_DO_NOT_TOUCH!", group = "drive")
 public class comp2_code extends LinearOpMode {
 
     private DcMotor intakeMotor;

@@ -52,7 +52,6 @@ public class auto_3_blue extends LinearOpMode {
                         RevHubOrientationOnRobot.UsbFacingDirection.UP));
         imu.initialize(parameters);
 
-        // ×©×™× ×œ×‘: ×‘-TeleOp ×”×’×“×¨×ª ×©× ×™×”× ×›-FORWARD. ×•×•×“× ×©×–×” ×ª×•×× ×¤×™×–×™×ª.
         shoot_u.setDirection(DcMotorSimple.Direction.REVERSE);
         shoot_d.setDirection(DcMotorSimple.Direction.FORWARD);
 
